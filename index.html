@@ -1,0 +1,711 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artlysoft Institute | Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F4F7FA;
+            color: #10243A;
+        }
+
+        /* NAVBAR */
+
+        .custom-navbar {
+            background-color: #10243A;
+            padding: 18px 0;
+        }
+
+        .navbar-brand {
+            color: #FFFFFF;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navbar-brand:hover {
+            color: #38BDF8;
+        }
+
+        #menu-toggle {
+            display: none;
+        }
+
+        .menu-icon {
+            display: none;
+            color: #FFFFFF;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar-nav {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .navbar-nav .nav-link {
+            color: #FFFFFF;
+            transition: 0.3s;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #38BDF8;
+        }
+
+        .register-btn {
+            background-color: #087EA4;
+            color: #FFFFFF;
+            padding: 10px 22px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .register-btn:hover {
+            background-color: #38BDF8;
+            color: #10243A;
+        }
+
+
+        /* HERO CAROUSEL */
+
+        .hero-carousel {
+            height: 480px;
+            position: relative;
+            overflow: hidden;
+            background-color: #10243A;
+        }
+
+        .hero-slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            animation: slideAnimation 15s infinite;
+        }
+
+        .slide-one {
+            background-image:
+                linear-gradient(rgba(10, 30, 50, 0.45), rgba(10, 30, 50, 0.45)),
+                url("hero1.jpg");
+            animation-delay: 0s;
+        }
+
+        .slide-two {
+            background-image:
+                linear-gradient(rgba(10, 30, 50, 0.45), rgba(10, 30, 50, 0.45)),
+                url("hero2.jpg");
+            animation-delay: 5s;
+        }
+
+        .slide-three {
+            background-image:
+                linear-gradient(rgba(10, 30, 50, 0.45), rgba(10, 30, 50, 0.45)),
+                url("hero77.jpg");
+            animation-delay: 10s;
+        }
+
+        .hero-slide h1 {
+            color: #FFFFFF;
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 2px 2px 8px #000000;
+        }
+
+        @keyframes slideAnimation {
+
+            0% {
+                opacity: 0;
+            }
+
+            5% {
+                opacity: 1;
+            }
+
+            30% {
+                opacity: 1;
+            }
+
+            35% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 0;
+            }
+
+        }
+
+
+        /* HOW OUR INSTITUTE WORKS */
+
+        .works-section {
+            padding: 75px 0;
+            background-color: #FFFFFF;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 35px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            text-align: center;
+            color: #60758A;
+            margin-bottom: 40px;
+        }
+
+        .work-card {
+            height: 100%;
+            background-color: #F4F7FA;
+            padding: 35px 25px;
+            text-align: center;
+            border-radius: 12px;
+            border: 1px solid #DCE6EF;
+            transition: 0.3s;
+        }
+
+        .work-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 22px rgba(16, 36, 58, 0.12);
+        }
+
+        .work-icon {
+            width: 70px;
+            height: 70px;
+            background-color: #DDF3FC;
+            color: #087EA4;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin: 0 auto 22px;
+        }
+
+        .work-card h3 {
+            font-size: 21px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .work-card p {
+            color: #60758A;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+
+        /* CONTACT SECTION */
+
+        .contact-section {
+            padding: 45px 15px;
+            background-color: #EAF2F8;
+        }
+
+        .contact-details {
+            max-width: 650px;
+            margin: auto;
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            text-align: center;
+            background-color: #FFFFFF;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(16, 36, 58, 0.08);
+        }
+
+        .contact-details i {
+            font-size: 25px;
+            color: #087EA4;
+            margin-bottom: 12px;
+        }
+
+        .contact-details h4 {
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        .contact-details p {
+            color: #60758A;
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+
+        /* FOOTER */
+
+        .footer {
+            background-color: #10243A;
+            color: #FFFFFF;
+            padding: 50px 0 20px;
+        }
+
+        .footer-column {
+            padding: 10px 18px;
+        }
+
+        .footer h4 {
+            font-size: 19px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .footer p {
+            color: #C5D3DF;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .footer a {
+            display: block;
+            color: #C5D3DF;
+            text-decoration: none;
+            margin-bottom: 12px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer a:hover {
+            color: #38BDF8;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            margin-right: 15px;
+            font-size: 22px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #52677A;
+            text-align: center;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            margin-bottom: 0;
+        }
+
+
+        /* MOBILE VIEW */
+
+        @media (max-width: 768px) {
+
+            .custom-navbar .container {
+                flex-wrap: wrap;
+            }
+
+            .menu-icon {
+                display: block;
+            }
+
+            .nav-menu {
+                display: none;
+                width: 100%;
+                padding-top: 20px;
+            }
+
+            #menu-toggle:checked ~ .nav-menu {
+                display: block;
+            }
+
+            .navbar-nav {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 14px;
+            }
+
+            .hero-carousel {
+                height: 350px;
+            }
+
+            .hero-slide {
+                padding: 20px;
+                background-position: center;
+            }
+
+            .hero-slide h1 {
+                font-size: 26px;
+            }
+
+            .section-title {
+                font-size: 29px;
+            }
+
+            .works-section {
+                padding: 55px 15px;
+            }
+
+            .contact-section {
+                padding: 40px 15px;
+            }
+
+            .contact-details {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .footer {
+                text-align: center;
+            }
+
+            .footer-column {
+                padding: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar custom-navbar">
+
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <a href="index.html" class="navbar-brand">
+                ARTLYSOFT
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <div class="nav-menu">
+
+                <ul class="navbar-nav">
+
+                    <li>
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="courses.html">Courses</a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="#contact">Contact Us</a>
+                    </li>
+
+                    <li>
+                        <a href="register.html" class="register-btn">Register</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO CAROUSEL -->
+
+    <section class="hero-carousel" id="home">
+
+        <div class="hero-slide slide-one">
+
+            <h1>Learn Today, Lead Tomorrow.</h1>
+
+        </div>
+
+
+        <div class="hero-slide slide-two">
+
+            <h1>Transform Your Skills Into Opportunities.</h1>
+
+        </div>
+
+
+        <div class="hero-slide slide-three">
+
+            <h1>Your Technology Journey Starts Here.</h1>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOW OUR INSTITUTE WORKS -->
+
+    <section class="works-section" id="works">
+
+        <div class="container">
+
+            <h2 class="section-title">How Our Institute Works</h2>
+
+            <p class="section-description">
+                A structured learning journey to build your technical career.
+            </p>
+
+
+            <div class="row g-4">
+
+
+                <div class="col-md-4">
+
+                    <div class="work-card">
+
+                        <div class="work-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <h3>Learn New Technologies</h3>
+
+                        <p>
+                            Understand software concepts and learn
+                            technologies through structured training sessions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="work-card">
+
+                        <div class="work-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+
+                        <h3>Practical Training</h3>
+
+                        <p>
+                            Improve your technical knowledge through
+                            hands-on exercises and practical projects.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="work-card">
+
+                        <div class="work-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+
+                        <h3>Career Development</h3>
+
+                        <p>
+                            Develop your skills, build confidence and
+                            prepare yourself for software industry opportunities.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT US -->
+
+    <section class="contact-section" id="contact">
+
+        <div class="container">
+
+            <h2 class="section-title">Get In Touch</h2>
+
+            <p class="section-description">
+                Have questions? We would love to hear from you.
+            </p>
+
+
+            <div class="contact-details">
+
+
+                <div>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <h4>Email Us</h4>
+
+                    <p>Add Official Email</p>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <h4>Call Us</h4>
+
+                    <p>Add Contact Number</p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+
+                <div class="col-md-3 footer-column">
+
+                    <h4>Artlysoft Institute</h4>
+
+                    <p>
+                        Building technical knowledge and developing
+                        skills for a better future in the software industry.
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-3 footer-column">
+
+                    <h4>Quick Links</h4>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="about.html">About Us</a>
+
+                    <a href="courses.html">Courses</a>
+
+                    <a href="#contact">Contact Us</a>
+
+                </div>
+
+
+                <div class="col-md-3 footer-column">
+
+                    <h4>Our Learning</h4>
+
+                    <a href="courses.html">Explore Courses</a>
+
+                    <a href="about.html">Our Institute</a>
+
+                    <a href="register.html">Register</a>
+
+                    <a href="#contact">Enquiries</a>
+
+                </div>
+
+
+                <div class="col-md-3 footer-column">
+
+                    <h4>Contact & Follow Us</h4>
+
+                    <p>
+                        <i class="fa-solid fa-envelope"></i>
+                        Email: Add Official Email
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        Phone: Add Contact Number
+                    </p>
+
+
+                    <div class="social-icons">
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Artlysoft Institute. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
